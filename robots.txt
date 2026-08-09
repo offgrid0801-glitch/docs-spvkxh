@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reference-sxx9dj.hartawin.site/sitemap.xml
